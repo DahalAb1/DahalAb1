@@ -4,7 +4,7 @@ CS & Applied Mathematics at Texas State University. I like getting underneath th
 
 Seeking a **Summer 2027 software engineering internship**.
 
-[LinkedIn](https://linkedin.com/in/abhinesh-dahal) · [Email](mailto:dahalabhinesh1@gmail.com)
+[LinkedIn](https://linkedin.com/in/abhinesh-dahal) · [Email](mailto:ab.dahal85@gmail.com)
 
 ## Projects
 
