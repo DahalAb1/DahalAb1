@@ -54,20 +54,6 @@ Co-built a communication platform that turns live conversational context into au
 </a>
 </p>
 
-**[Neural network from scratch](https://github.com/DahalAb1/Neural-Network-From-Scratch)** · Python<br>
-A small XOR network with a walkthrough of forward passes, gradients, and learning.
-
-<p>
-<a href="https://github.com/DahalAb1/Neural-Network-From-Scratch">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/network-static-dark.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/network-static-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg">
-    <img src="assets/network-light.svg" width="400" alt="Neural-network forward pass: two inputs, two hidden neurons, and one output.">
-  </picture>
-</a>
-</p>
-
 [All repositories →](https://github.com/DahalAb1?tab=repositories)
 
 ## What interests me
