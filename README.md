@@ -9,7 +9,9 @@ Seeking a **Summer 2027 software engineering internship**.
 ## Projects
 
 **[raft-kv](https://github.com/DahalAb1/raft-kv)** · Go<br>
-A replicated key/value store with leader election, crash persistence, and snapshots. **[Try the interactive Raft demo →](https://dahalab1.github.io/raft-demo/)**
+A replicated key/value store that keeps working when servers crash, with leader election, crash persistence, and snapshots. Replacing timer-based waits with event-driven replication cut sequential write latency from **222 ms to about 30 ms**.
+
+**[Try the interactive Raft demo →](https://dahalab1.github.io/raft-demo/)** · [How I built and debugged it](https://github.com/DahalAb1/raft-kv/blob/main/docs/build-story.md)
 
 <p>
 <a href="https://dahalab1.github.io/raft-demo/">
@@ -23,11 +25,9 @@ A replicated key/value store with leader election, crash persistence, and snapsh
 </p>
 
 **[Redis-style server](https://github.com/DahalAb1/Redis)** · C++<br>
-Non-blocking sockets, an event loop, and incremental hash-table resizing.
+An in-memory key-value server on raw TCP sockets that sustains about **110,000 requests/sec across 5,000 connections on one thread**, using non-blocking I/O and a `poll()` event loop.
 
-At 4 million keys, the custom hash table recorded a maximum insert time of **0.429 ms vs. 241 ms for `std::unordered_map`—about 560× shorter** in this microbenchmark. [Results and methodology](https://github.com/DahalAb1/Redis/tree/main/bench#incremental-resize-vs-stdunordered_map-tail-latency).
-
-Custom entries and hashes were prepared before timing; `std::unordered_map` included that work during insertion.
+Its hash table resizes a little at a time, which kept the slowest insert under 1 ms at 4 million keys. [Benchmarks, methodology, and limits →](https://github.com/DahalAb1/Redis/tree/main/bench)
 
 <p>
 <a href="https://github.com/DahalAb1/Redis">
@@ -56,8 +56,10 @@ Co-built a communication platform that turns live conversational context into au
 
 [All repositories →](https://github.com/DahalAb1?tab=repositories)
 
-## What interests me
+## What I'm working on
 
-Distributed systems, database internals, and the math behind learning algorithms. I learn by implementing the pieces, testing edge cases, and explaining what I find.
+Undergraduate research on high-performance data compression in C++, where I'm adding half-precision (FP16) support to a lossy quantizer.
 
-Recent work spans **Go, C++, Rust, Python, and TypeScript**.
+I'm most interested in distributed systems, database internals, and making code run fast. I learn by building the pieces, testing edge cases, and explaining what I find.
+
+Recent work spans **C++, Go, Rust, Python, and TypeScript**.
